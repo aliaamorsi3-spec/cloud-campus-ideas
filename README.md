@@ -9,6 +9,8 @@
 - Fewer missing or outdated files before quizzes and exams.
 - Better organization and time savings for both students and instructors throughout the semester.
 ## Problem Statement
-Students often struggle to find organized, up-to-date university course materials in one central place, as lectures, slides, and study resources end up scattered across different chats and platforms.
+University students often struggle to find organized and up-to-date course materials. Lecture slides, notes, and study resources are scattered across different chats and platforms, making them difficult to find.
 ## Proposed Idea
-A shared cloud space for university course materials where students and peers can upload, organize, and access lectures, notes, and study files easily in one place.
+- Provide one shared cloud space for university course materials.
+- Allow students and instructors to upload and organize lectures, slides, and notes.
+- Make study materials easy to access in one place.
