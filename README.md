@@ -9,6 +9,6 @@
 - Fewer missing or outdated files before quizzes and exams.
 - Better organization and time savings for both students and instructors throughout the semester.
 ## Problem Statement
-Students often miss campus announcements and events because information is spread across many places.
+Students often struggle to find organized, up-to-date university course materials in one central place, as lectures, slides, and study resources end up scattered across different chats and platforms.
 ## Proposed Idea
-A cloud-based platform that collects campus announcements, events and student ideas in one place.
+A shared cloud space for university course materials where students and peers can upload, organize, and access lectures, notes, and study files easily in one place.
